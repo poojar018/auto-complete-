@@ -1,0 +1,8 @@
+autocomplete project 
+
+commands execution
+
+
+$env:Path += ";C:\msys64\ucrt64\bin"
+gcc -Wall autocomplete.c -o autocomplete
+.\autocomplete.exe

@@ -1,0 +1,6 @@
+{
+  "name": "LexiTrie",
+  "description": "Web-based Trie autocomplete engine with frequency ranking, edit-distance spellcheck, interactive tree explorer, speed benchmark, and complete project ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

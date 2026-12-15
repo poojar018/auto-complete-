@@ -1,0 +1,50 @@
+ant 1
+app 1
+apple 1
+application 1
+apply 1
+banana 1
+band 1
+bank 1
+c programming language 1
+car 1
+card 2
+care 1
+cart 1
+cat 1
+code 1
+coding 1
+college 1
+compile 1
+compiler 1
+computer 1
+computer programming 1
+data 1
+data analysis 1
+data manipulation 1
+database 1
+english 1
+environmental science 1
+facebook 1
+hare krishna 1
+instagram 1
+kannayya 1
+krishna 1
+little krishna 1
+maths 1
+mukundha 1
+pooja 1
+program 2
+programming 2
+python 1
+reels 1
+science 1
+snapchat 1
+social 1
+social studies 1
+student 1
+study 1
+system 1
+twitter 1
+whatsapp 1
+whatsapp web 1
